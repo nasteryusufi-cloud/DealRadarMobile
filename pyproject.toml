@@ -1,0 +1,38 @@
+[project]
+name = "dealradar-mobile"
+version = "0.1.0"
+description = "DealRadar Android & Mobil indirim takip uygulamasi"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "flet>=1.0",
+    "httpx>=0.28",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.8",
+]
+
+[tool.flet]
+org = "com.dealradar"
+product = "DealRadar"
+copyright = "DealRadar"
+
+[tool.flet.icons]
+android = "assets/icon.png"
+
+[tool.flet.splash]
+color = "#0d1117"
+dark_color = "#0d1117"
+android_gravity = "center"
+
+[tool.flet.android]
+permissions = ["android.permission.INTERNET"]
+adaptive_icon_background = "#1f6feb"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
